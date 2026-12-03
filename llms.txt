@@ -31,3 +31,4 @@ OPSWAT Academy Critical Infrastructure Protection; Using Python to Access Web Da
 - The page contains decorative animated frames, a roaming cat and toys; they are hidden from assistive technology and carry no content.
 - The ATT&CK demo on the page uses keyword rules, not the research classifier.
 - Experimental WebMCP tools (get_profile, map_attack_techniques, set_language) are registered when the browser supports navigator.modelContext.
+- The boot screen, scene transitions, title cards, ASCII view, gradients and SVG motion graphics are decorative and hidden from assistive tech. Add ?noboot to skip the boot screen.
